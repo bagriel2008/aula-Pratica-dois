@@ -1,0 +1,661 @@
+[
+    {
+        "name": "The Weeknd: After Hours Til Dawn - São Paulo",
+        "type": "event",
+        "id": "ZFIMVHtnMZ177sv_",
+        "url": "https://www.ticketmaster.com.br/event/the-weeknd-after-hours-til-dawn-venda-geral-30-04-sao-paulo",
+        "locale": "en-br",
+        "images": [
+            {
+                "ratio": "3_2",
+                "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_ARTIST_PAGE_3_2.jpg",
+                "width": 305,
+                "height": 203,
+                "fallback": false
+            },
+            {
+                "ratio": "16_9",
+                "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_RETINA_PORTRAIT_16_9.jpg",
+                "width": 640,
+                "height": 360,
+                "fallback": false
+            },
+            {
+                "ratio": "3_2",
+                "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_TABLET_LANDSCAPE_3_2.jpg",
+                "width": 1024,
+                "height": 683,
+                "fallback": false
+            },
+            {
+                "ratio": "16_9",
+                "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_SOURCE",
+                "width": 2426,
+                "height": 1365,
+                "fallback": false
+            },
+            {
+                "ratio": "16_9",
+                "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_RECOMENDATION_16_9.jpg",
+                "width": 100,
+                "height": 56,
+                "fallback": false
+            },
+            {
+                "ratio": "4_3",
+                "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_CUSTOM.jpg",
+                "width": 305,
+                "height": 225,
+                "fallback": false
+            },
+            {
+                "ratio": "16_9",
+                "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_EVENT_DETAIL_PAGE_16_9.jpg",
+                "width": 205,
+                "height": 115,
+                "fallback": false
+            },
+            {
+                "ratio": "16_9",
+                "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_TABLET_LANDSCAPE_16_9.jpg",
+                "width": 1024,
+                "height": 576,
+                "fallback": false
+            },
+            {
+                "ratio": "16_9",
+                "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_RETINA_LANDSCAPE_16_9.jpg",
+                "width": 1136,
+                "height": 639,
+                "fallback": false
+            },
+            {
+                "ratio": "3_2",
+                "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_RETINA_PORTRAIT_3_2.jpg",
+                "width": 640,
+                "height": 427,
+                "fallback": false
+            },
+            {
+                "ratio": "16_9",
+                "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+                "width": 2048,
+                "height": 1152,
+                "fallback": false
+            }
+        ],
+        "dates": {
+            "start": {
+                "localDate": "2026-04-30",
+                "localTime": "21:00:00",
+                "dateTime": "2026-05-01T00:00:00Z",
+                "dateTBD": false,
+                "dateTBA": false,
+                "timeTBA": false,
+                "noSpecificTime": false
+            },
+            "timezone": "America/Sao_Paulo",
+            "status": {
+                "code": "onsale"
+            },
+            "spanMultipleDays": false
+        },
+        "classifications": [
+            {
+                "primary": true,
+                "segment": {
+                    "id": "KZFzniwnSyZfZ7v7nJ",
+                    "name": "Music"
+                },
+                "genre": {
+                    "id": "KnvZfZ7vAv1",
+                    "name": "Hip-Hop/Rap"
+                },
+                "subGenre": {
+                    "id": "KZazBEonSMnZfZ7vkvl",
+                    "name": "Hip-Hop/Rap"
+                },
+                "family": false
+            }
+        ],
+        "location": {
+            "longitude": "-46.7210506",
+            "latitude": "-23.6002654"
+        },
+        "_links": {
+            "self": {
+                "href": "/discovery/v2/events/ZFIMVHtnMZ177sv_?locale=en-br"
+            },
+            "attractions": [
+                {
+                    "href": "/discovery/v2/attractions/K8vZ9172Ln7?locale=en-us"
+                }
+            ],
+            "venues": [
+                {
+                    "href": "/discovery/v2/venues/ZGIMVHtnMZeede?locale=en-br"
+                }
+            ]
+        },
+        "_embedded": {
+            "venues": [
+                {
+                    "name": "MorumBis",
+                    "type": "venue",
+                    "id": "ZGIMVHtnMZeede",
+                    "url": "morumbis",
+                    "locale": "en-br",
+                    "timezone": "America/Sao_Paulo",
+                    "city": {},
+                    "state": {
+                        "stateCode": "SP"
+                    },
+                    "country": {
+                        "countryCode": "BR"
+                    },
+                    "address": {},
+                    "location": {
+                        "longitude": "-46.7210506",
+                        "latitude": "-23.6002654"
+                    },
+                    "upcomingEvents": {
+                        "crowder": 8,
+                        "_total": 8,
+                        "_filtered": 0
+                    },
+                    "_links": {
+                        "self": {
+                            "href": "/discovery/v2/venues/ZGIMVHtnMZeede?locale=en-br"
+                        }
+                    }
+                }
+            ],
+            "attractions": [
+                {
+                    "name": "The Weeknd",
+                    "type": "attraction",
+                    "id": "K8vZ9172Ln7",
+                    "url": "https://www.ticketmaster.com/the-weeknd-tickets/artist/1697014",
+                    "locale": "en-us",
+                    "externalLinks": {
+                        "youtube": [
+                            {
+                                "url": "https://www.youtube.com/user/xoxxxoooxo"
+                            }
+                        ],
+                        "twitter": [
+                            {
+                                "url": "https://twitter.com/TheWeeknd"
+                            }
+                        ],
+                        "itunes": [
+                            {
+                                "url": "https://itunes.apple.com/artist/id479756766"
+                            }
+                        ],
+                        "lastfm": [
+                            {
+                                "url": "http://www.last.fm/music/The+Weeknd"
+                            }
+                        ],
+                        "tiktok": [
+                            {
+                                "url": "https://www.tiktok.com/@theweeknd"
+                            }
+                        ],
+                        "spotify": [
+                            {
+                                "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+                            }
+                        ],
+                        "wiki": [
+                            {
+                                "url": "https://en.wikipedia.org/wiki/The_Weeknd"
+                            }
+                        ],
+                        "facebook": [
+                            {
+                                "url": "https://www.facebook.com/theweeknd"
+                            }
+                        ],
+                        "musicbrainz": [
+                            {
+                                "id": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
+                                "url": "https://musicbrainz.org/artist/c8b03190-306c-4120-bb0b-6f2ebfc06ea9"
+                            }
+                        ],
+                        "instagram": [
+                            {
+                                "url": "https://www.instagram.com/theweeknd/"
+                            }
+                        ],
+                        "homepage": [
+                            {
+                                "url": "https://www.theweeknd.com/"
+                            }
+                        ]
+                    },
+                    "aliases": [
+                        "the weekend",
+                        "weekend",
+                        "weakend"
+                    ],
+                    "images": [
+                        {
+                            "ratio": "3_2",
+                            "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_ARTIST_PAGE_3_2.jpg",
+                            "width": 305,
+                            "height": 203,
+                            "fallback": false
+                        },
+                        {
+                            "ratio": "16_9",
+                            "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_RETINA_PORTRAIT_16_9.jpg",
+                            "width": 640,
+                            "height": 360,
+                            "fallback": false
+                        },
+                        {
+                            "ratio": "3_2",
+                            "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_TABLET_LANDSCAPE_3_2.jpg",
+                            "width": 1024,
+                            "height": 683,
+                            "fallback": false
+                        },
+                        {
+                            "ratio": "16_9",
+                            "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_SOURCE",
+                            "width": 2426,
+                            "height": 1365,
+                            "fallback": false
+                        },
+                        {
+                            "ratio": "16_9",
+                            "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_RECOMENDATION_16_9.jpg",
+                            "width": 100,
+                            "height": 56,
+                            "fallback": false
+                        },
+                        {
+                            "ratio": "4_3",
+                            "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_CUSTOM.jpg",
+                            "width": 305,
+                            "height": 225,
+                            "fallback": false
+                        },
+                        {
+                            "ratio": "16_9",
+                            "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_EVENT_DETAIL_PAGE_16_9.jpg",
+                            "width": 205,
+                            "height": 115,
+                            "fallback": false
+                        },
+                        {
+                            "ratio": "16_9",
+                            "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_TABLET_LANDSCAPE_16_9.jpg",
+                            "width": 1024,
+                            "height": 576,
+                            "fallback": false
+                        },
+                        {
+                            "ratio": "16_9",
+                            "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_RETINA_LANDSCAPE_16_9.jpg",
+                            "width": 1136,
+                            "height": 639,
+                            "fallback": false
+                        },
+                        {
+                            "ratio": "3_2",
+                            "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_RETINA_PORTRAIT_3_2.jpg",
+                            "width": 640,
+                            "height": 427,
+                            "fallback": false
+                        },
+                        {
+                            "ratio": "16_9",
+                            "url": "https://s1.ticketm.net/dam/a/966/779d1731-4094-4a97-bc16-1341dcb41966_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+                            "width": 2048,
+                            "height": 1152,
+                            "fallback": false
+                        }
+                    ],
+                    "classifications": [
+                        {
+                            "primary": true,
+                            "segment": {
+                                "id": "KZFzniwnSyZfZ7v7nJ",
+                                "name": "Music"
+                            },
+                            "genre": {
+                                "id": "KnvZfZ7vAv1",
+                                "name": "Hip-Hop/Rap"
+                            },
+                            "subGenre": {
+                                "id": "KZazBEonSMnZfZ7vkdA",
+                                "name": "Urban"
+                            },
+                            "type": {
+                                "id": "KZAyXgnZfZ7v7nI",
+                                "name": "Undefined"
+                            },
+                            "subType": {
+                                "id": "KZFzBErXgnZfZ7v7lJ",
+                                "name": "Undefined"
+                            },
+                            "family": false
+                        }
+                    ],
+                    "upcomingEvents": {
+                        "mfx-dk": 2,
+                        "ticketnet": 5,
+                        "mfx-se": 13,
+                        "mfx-nl": 6,
+                        "mfx-es": 8,
+                        "ticketmaster": 9,
+                        "mfx-de": 18,
+                        "trium": 3,
+                        "mfx-it": 9,
+                        "mfx-pl": 8,
+                        "crowder": 1,
+                        "_total": 82,
+                        "_filtered": 0
+                    },
+                    "_links": {
+                        "self": {
+                            "href": "/discovery/v2/attractions/K8vZ9172Ln7?locale=en-us"
+                        }
+                    }
+                }
+            ]
+        },
+        "etl_data_hora_extracao": "2026-04-29T14:44:43.579741"
+    },
+    {
+        "name": "Creedence no Qualistage - RJ",
+        "type": "event",
+        "id": "ZFIMVHtnMZ17AS_7",
+        "url": "https://www.ticketmaster.com.br/event/creedence-no-qualistage-rj-2026",
+        "locale": "en-br",
+        "images": [
+            {
+                "ratio": "16_9",
+                "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_EVENT_DETAIL_PAGE_16_9.jpg",
+                "width": 205,
+                "height": 115,
+                "fallback": true
+            },
+            {
+                "ratio": "16_9",
+                "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_PORTRAIT_16_9.jpg",
+                "width": 640,
+                "height": 360,
+                "fallback": true
+            },
+            {
+                "ratio": "16_9",
+                "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RECOMENDATION_16_9.jpg",
+                "width": 100,
+                "height": 56,
+                "fallback": true
+            },
+            {
+                "ratio": "4_3",
+                "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_CUSTOM.jpg",
+                "width": 305,
+                "height": 225,
+                "fallback": true
+            },
+            {
+                "ratio": "16_9",
+                "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+                "width": 1136,
+                "height": 639,
+                "fallback": true
+            },
+            {
+                "ratio": "3_2",
+                "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_3_2.jpg",
+                "width": 1024,
+                "height": 683,
+                "fallback": true
+            },
+            {
+                "ratio": "16_9",
+                "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_16_9.jpg",
+                "width": 1024,
+                "height": 576,
+                "fallback": true
+            },
+            {
+                "ratio": "3_2",
+                "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_PORTRAIT_3_2.jpg",
+                "width": 640,
+                "height": 427,
+                "fallback": true
+            },
+            {
+                "ratio": "16_9",
+                "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+                "width": 2048,
+                "height": 1152,
+                "fallback": true
+            },
+            {
+                "ratio": "3_2",
+                "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_ARTIST_PAGE_3_2.jpg",
+                "width": 305,
+                "height": 203,
+                "fallback": true
+            }
+        ],
+        "dates": {
+            "start": {
+                "localDate": "2026-05-01",
+                "localTime": "21:30:00",
+                "dateTime": "2026-05-02T00:30:00Z",
+                "dateTBD": false,
+                "dateTBA": false,
+                "timeTBA": false,
+                "noSpecificTime": false
+            },
+            "timezone": "America/Sao_Paulo",
+            "status": {
+                "code": "onsale"
+            },
+            "spanMultipleDays": false
+        },
+        "classifications": [
+            {
+                "primary": true,
+                "segment": {
+                    "id": "KZFzniwnSyZfZ7v7nJ",
+                    "name": "Music"
+                },
+                "genre": {
+                    "id": "KnvZfZ7vAeA",
+                    "name": "Rock"
+                },
+                "subGenre": {
+                    "id": "KZazBEonSMnZfZ7v6dt",
+                    "name": "Alternative Rock"
+                },
+                "family": false
+            }
+        ],
+        "location": {
+            "longitude": "-43.36089723",
+            "latitude": "-22.98135949"
+        },
+        "_links": {
+            "self": {
+                "href": "/discovery/v2/events/ZFIMVHtnMZ17AS_7?locale=en-br"
+            },
+            "attractions": [
+                {
+                    "href": "/discovery/v2/attractions/K8vZ9172IX0?locale=en-us"
+                }
+            ],
+            "venues": [
+                {
+                    "href": "/discovery/v2/venues/KovZ917ARjF?locale=en-us"
+                }
+            ]
+        },
+        "_embedded": {
+            "venues": [
+                {
+                    "name": "Qualistage",
+                    "type": "venue",
+                    "id": "KovZ917ARjF",
+                    "url": "http://www.ticketmaster.com.br/venue/385027",
+                    "locale": "en-us",
+                    "timezone": "America/Sao_Paulo",
+                    "city": {
+                        "name": "Rio de Janeiro"
+                    },
+                    "state": {
+                        "name": "Rio de Janeiro",
+                        "stateCode": "RJ"
+                    },
+                    "country": {
+                        "name": "Brazil",
+                        "countryCode": "BR"
+                    },
+                    "address": {},
+                    "location": {
+                        "longitude": "-43.36089723",
+                        "latitude": "-22.98135949"
+                    },
+                    "upcomingEvents": {
+                        "crowder": 14,
+                        "_total": 14,
+                        "_filtered": 0
+                    },
+                    "_links": {
+                        "self": {
+                            "href": "/discovery/v2/venues/KovZ917ARjF?locale=en-us"
+                        }
+                    }
+                }
+            ],
+            "attractions": [
+                {
+                    "name": "Creedence",
+                    "type": "attraction",
+                    "id": "K8vZ9172IX0",
+                    "url": "https://www.ticketmaster.com/creedence-tickets/artist/1712631",
+                    "locale": "en-us",
+                    "images": [
+                        {
+                            "ratio": "16_9",
+                            "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_EVENT_DETAIL_PAGE_16_9.jpg",
+                            "width": 205,
+                            "height": 115,
+                            "fallback": true
+                        },
+                        {
+                            "ratio": "4_3",
+                            "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_CUSTOM.jpg",
+                            "width": 305,
+                            "height": 225,
+                            "fallback": true
+                        },
+                        {
+                            "ratio": "16_9",
+                            "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+                            "width": 1136,
+                            "height": 639,
+                            "fallback": true
+                        },
+                        {
+                            "ratio": "3_2",
+                            "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_3_2.jpg",
+                            "width": 1024,
+                            "height": 683,
+                            "fallback": true
+                        },
+                        {
+                            "ratio": "16_9",
+                            "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_16_9.jpg",
+                            "width": 1024,
+                            "height": 576,
+                            "fallback": true
+                        },
+                        {
+                            "ratio": "3_2",
+                            "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_PORTRAIT_3_2.jpg",
+                            "width": 640,
+                            "height": 427,
+                            "fallback": true
+                        },
+                        {
+                            "ratio": "16_9",
+                            "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+                            "width": 2048,
+                            "height": 1152,
+                            "fallback": true
+                        },
+                        {
+                            "ratio": "16_9",
+                            "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_PORTRAIT_16_9.jpg",
+                            "width": 640,
+                            "height": 360,
+                            "fallback": true
+                        },
+                        {
+                            "ratio": "16_9",
+                            "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RECOMENDATION_16_9.jpg",
+                            "width": 100,
+                            "height": 56,
+                            "fallback": true
+                        },
+                        {
+                            "ratio": "3_2",
+                            "url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_ARTIST_PAGE_3_2.jpg",
+                            "width": 305,
+                            "height": 203,
+                            "fallback": true
+                        }
+                    ],
+                    "classifications": [
+                        {
+                            "primary": true,
+                            "segment": {
+                                "id": "KZFzniwnSyZfZ7v7nJ",
+                                "name": "Music"
+                            },
+                            "genre": {
+                                "id": "KnvZfZ7vAeA",
+                                "name": "Rock"
+                            },
+                            "subGenre": {
+                                "id": "KZazBEonSMnZfZ7v6dt",
+                                "name": "Alternative Rock"
+                            },
+                            "type": {
+                                "id": "KZAyXgnZfZ7v7nI",
+                                "name": "Undefined"
+                            },
+                            "subType": {
+                                "id": "KZFzBErXgnZfZ7v7lJ",
+                                "name": "Undefined"
+                            },
+                            "family": false
+                        }
+                    ],
+                    "upcomingEvents": {
+                        "crowder": 1,
+                        "_total": 1,
+                        "_filtered": 0
+                    },
+                    "_links": {
+                        "self": {
+                            "href": "/discovery/v2/attractions/K8vZ9172IX0?locale=en-us"
+                        }
+                    }
+                }
+            ]
+        },
+        "etl_data_hora_extracao": "2026-04-29T14:44:43.579748"
+    }
+]
